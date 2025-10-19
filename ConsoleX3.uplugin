@@ -1,0 +1,31 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.2",
+	"FriendlyName": "ConsoleX3",
+	"Description": "Advanced command console with networking support.",
+	"Category": "Other",
+	"CreatedBy": "Ten Trillion Triangles LLC",
+	"CreatedByURL": "",
+	"DocsURL": "https://docs.google.com/document/d/1Z4G_bqT1Q2FPi7Cl2l8zBfbynI8gILNEycXxsnfJDXc/edit?usp=sharing",
+	"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/67a8f1e84b9d4178ad2dfe4d7c818fe9",
+	"SupportURL": "https://discord.gg/kBYvDQ8udQ",
+	"EngineVersion": "5.3.0",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "ConsoleX3",
+			"Type": "Runtime",
+			"LoadingPhase": "PreLoadingScreen",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac",
+				"Android",
+				"Linux"
+			]
+		}
+	]
+}
